@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.png" alt="Mahan Ghazanfari — Python Backend Development" width="100%" />
+  <img src="./banner.webp" alt="Mahan Ghazanfari — Python Backend Development" width="100%" />
 </div>
 
 <h1 align="center">Hi, I'm Mahan Ghazanfari 👋</h1>
