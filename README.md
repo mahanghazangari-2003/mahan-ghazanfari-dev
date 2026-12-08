@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.png" alt="Mahan Ghazanfari — Python Backend Development" width="100%" />
+  <img src="./banner.webp" alt="Mahan Ghazanfari — Python Backend Development" width="100%" />
 </div>
 
 <h1 align="center">Hi, I'm Mahan Ghazanfari 👋</h1>
@@ -60,7 +60,6 @@ A Persian-language clinic-discovery frontend designed to help users explore heal
 
 ## Contact
 
-- Email: [saeed.ghazanfari.dev@gmail.com](mailto:saeed.ghazanfari.dev@gmail.com)
 
 ---
 
