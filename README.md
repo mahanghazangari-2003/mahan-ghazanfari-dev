@@ -60,6 +60,7 @@ A Persian-language clinic-discovery frontend designed to help users explore heal
 
 ## Contact
 
+- LinkedIn: [Mahan Ghazanfari](https://www.linkedin.com/in/mahan-ghazanfari-ab0056455/)
 
 ---
 
