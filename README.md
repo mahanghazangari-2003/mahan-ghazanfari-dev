@@ -46,7 +46,7 @@ I will update these levels as I gain more hands-on experience.
 
 A Persian-language clinic-discovery frontend designed to help users explore healthcare centers by specialty, location, and visit type.
 
-- **Repository:** [View Clinify on GitHub](https://github.com/saeedghazanfaridev-lang/clinfay) (repository name: `clinfay`)
+- **Repository:** [View Clinify on GitHub](https://github.com/mahanghazangari-2003/clinfay) (repository name: `clinfay`)
 - **Live demo:** [clinify-react.vercel.app](https://clinify-react.vercel.app/)
 - **Status:** In progress — the React frontend currently uses sample data. Real clinic search, authentication, appointment booking, and a Python backend are not implemented yet.
 - **Tech stack:** React · JavaScript · Vite · Tailwind CSS
